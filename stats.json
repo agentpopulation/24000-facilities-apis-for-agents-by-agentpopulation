@@ -1,0 +1,49 @@
+{
+ "repo": "24000-facilities-apis-for-agents-by-agentpopulation",
+ "title": "Public facilities API endpoints",
+ "kind": "topic",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 24207,
+ "unique_urls": 24207,
+ "services": 4214,
+ "formats": {
+  "json": 23103,
+  "csv": 310,
+  "xml": 432,
+  "geojson": 361,
+  "gbfs": 1
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 10337,
+  "Government & Open Data": 8415,
+  "Transport & Mobility": 1536,
+  "Environment": 871,
+  "Hydrology & Oceans": 774,
+  "Weather & Climate": 598,
+  "Health": 517,
+  "Hazards": 310,
+  "Energy": 309,
+  "Statistics & Economy": 255,
+  "Maritime": 177,
+  "Finance": 49,
+  "Aviation": 37,
+  "Science": 22
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows whose title contains one of these words: `facility, facilities`; rows of organisations tagged `coursework-org` and rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Public_facilities_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 24207
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
